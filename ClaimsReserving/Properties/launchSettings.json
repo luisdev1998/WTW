@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "ClaimsReserving": {
+      "commandName": "Project",
+      "commandLineArgs": "C:\\Users\\luisi\\Desktop\\WTW\\Data\\sample-input.csv C:\\Users\\luisi\\Desktop\\WTW\\Data\\sample-output.csv"
+    }
+  }
+}
